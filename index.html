@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thenuri Perera · Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Epilogue:wght@300;400;600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CANVAS BACKGROUND -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-bar"></div>
+      <div class="loader-text" id="loaderText">000</div>
+    </div>
+  </div>
+
+  <!-- SIDE LABEL -->
+  <div class="side-label side-left">
+    <span>THENURI PERERA</span>
+  </div>
+  <div class="side-label side-right">
+    <span>SOFTWARE ENGINEER · 2026</span>
+  </div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bracket">[</span>TP<span class="logo-bracket">]</span>
+    </a>
+    <div class="nav-center" id="navCenter">
+      <a href="#about" data-num="01">About</a>
+      <a href="#projects" data-num="02">Projects</a>
+      <a href="#skills" data-num="03">Skills</a>
+      <a href="#contact" data-num="04">Contact</a>
+    </div>
+    <div class="nav-right">
+      <span class="nav-status"><span class="blink-dot"></span>Available</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about"   data-num="01" class="mob-link">About</a>
+    <a href="#projects" data-num="02" class="mob-link">Projects</a>
+    <a href="#skills"  data-num="03" class="mob-link">Skills</a>
+    <a href="#contact" data-num="04" class="mob-link">Contact</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-grid">
+
+      <div class="hero-left">
+        <div class="hero-tag anim-in"  style="--d:0.2s">
+          <span class="tag-line"></span>
+          <span>BSC SOFTWARE ENGINEERING · UNIVERSITY OF KELANIYA</span>
+        </div>
+        <h1 class="anim-in" style="--d:0.35s">
+          <span class="h1-line">Thenuri Perera</span>
+        </h1>
+        <p class="hero-desc anim-in" style="--d:0.5s">
+          I'm Thenuri Perera — a second year software engineering student passionate about crafting clean, efficient, and meaningful software experiences.
+        </p>
+        <div class="hero-actions anim-in" style="--d:0.65s">
+          <a href="#projects" class="btn-cta">
+            <span>View Work</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#contact" class="btn-outline-cta">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-right anim-in" style="--d:0.4s">
+        <div class="photo-container">
+          <div class="photo-geo geo-1"></div>
+          <div class="photo-geo geo-2"></div>
+          <div class="photo-geo geo-3"></div>
+          <div class="photo-wrap">
+            <img src="images/profilePic.jpeg" alt="Thenuri Perera" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about">
+    <div class="section-wrap">
+      <div class="sec-label reveal">
+        <span class="sec-num">01</span>
+        <span class="sec-slash">/</span>
+        <span class="sec-name">ABOUT</span>
+      </div>
+      <div class="about-layout">
+        <div class="about-headline reveal">
+          <h2>Turning<br /><em>complex</em><br />problems<br />into<br />clean code.</h2>
+        </div>
+        <div class="about-content">
+          <div class="about-text reveal">
+            <p>I'm <strong>Thenuri Perera</strong>, a passionate software engineering undergraduate at the <strong>University of Kelaniya</strong>, Sri Lanka. Currently in my second year of a BSc (Hons) in Software Engineering.</p>
+            <p>I love the intersection of logic and creativity — architecting backend systems, designing intuitive front-ends, and contributing to open-source projects that matter.</p>
+            <p>When I'm not pushing code, I'm exploring new frameworks, solving competitive programming challenges, and levelling up my craft every day.</p>
+          </div>
+          <div class="about-cards reveal">
+            <div class="info-card">
+              <div class="ic-label">Education</div>
+              <div class="ic-title">University of Kelaniya</div>
+              <div class="ic-sub">BSc (Hons) Software Engineering</div>
+              <div class="ic-meta">2025 – Present · Faculty of Science</div>
+            </div>
+            <div class="info-card">
+              <div class="ic-label">Interests</div>
+              <div class="ic-title">Full-Stack · UI/UX</div>
+              <div class="ic-sub">Open Source · Systems Design</div>
+              <div class="ic-meta">Always learning something new</div>
+            </div>
+            <div class="info-card ic-location">
+              <div class="ic-label">Location</div>
+              <div class="ic-title">Sri Lanka</div>
+              <div class="ic-sub">Panadura</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects">
+    <div class="section-wrap">
+      <div class="sec-label reveal">
+        <span class="sec-num">02</span>
+        <span class="sec-slash">/</span>
+        <span class="sec-name">PROJECTS</span>
+      </div>
+      <h2 class="section-title reveal">Featured <em>Work</em></h2>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills">
+    <div class="section-wrap">
+      <div class="sec-label reveal">
+        <span class="sec-num">03</span>
+        <span class="sec-slash">/</span>
+        <span class="sec-name">SKILLS</span>
+      </div>
+      <h2 class="section-title reveal">Tech <em>Stack</em></h2>
+      <div class="skills-layout">
+        <div class="skills-list" id="skillsList"></div>
+        <div class="skills-aside reveal">
+          <div class="aside-box">
+            <div class="aside-title">Currently Learning</div>
+            <ul class="aside-list">
+              <li>React.js</li>
+              <li>Node.js</li>
+              <li>Spring Boot</li>
+            </ul>
+          </div>
+          <div class="aside-box">
+            <div class="aside-title">Tools & Workflow</div>
+            <ul class="aside-list">
+              <li>VS Code</li>
+              <li>Git & GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <div class="section-wrap">
+      <div class="sec-label reveal">
+        <span class="sec-num">04</span>
+        <span class="sec-slash">/</span>
+        <span class="sec-name">CONTACT</span>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-left reveal">
+          <h2>Let's build<br /><em>something</em><br />together.</h2>
+          <p>Open to freelance projects and open-source collaborations. Drop me a message — I reply within 24 hours.</p>
+        </div>
+        <div class="contact-right reveal">
+          <form id="contactForm" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="cName">Name</label>
+                <input type="text" id="cName" name="name" placeholder="Your name" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="cEmail">Email</label>
+                <input type="email" id="cEmail" name="email" placeholder="your@email.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="cSubject">Subject</label>
+              <input type="text" id="cSubject" name="subject" placeholder="What's this about?" />
+            </div>
+            <div class="field">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span id="submitLabel">Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-msg" id="formMsg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-logo">[TP]</span>
+        <span>© 2026 Thenuri Perera</span>
+      </div>
+      <div class="footer-mid">
+        <span class="blink-dot"></span>
+        <span>Available for opportunities</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
