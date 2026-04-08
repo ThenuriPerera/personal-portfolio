@@ -29,6 +29,7 @@ function resizeCanvas() {
 resizeCanvas();
 window.addEventListener('resize', resizeCanvas);
 
+// Dot grid
 function drawGrid() {
   ctx.clearRect(0, 0, W, H);
   const spacing = 50;
@@ -42,6 +43,7 @@ function drawGrid() {
   }
 }
 
+// Floating particles
 class Particle {
   constructor() { this.reset(); }
   reset() {
@@ -87,6 +89,7 @@ hamburger.addEventListener('click', () => {
   mobileMenu.classList.toggle('open');
 });
 
+// Close mobile menu on link click
 document.querySelectorAll('.mob-link').forEach(link => {
   link.addEventListener('click', () => {
     hamburger.classList.remove('open');
@@ -94,6 +97,7 @@ document.querySelectorAll('.mob-link').forEach(link => {
   });
 });
 
+// Active nav highlight on scroll
 const sections = document.querySelectorAll('section[id]');
 const navLinks  = document.querySelectorAll('.nav-center a');
 
@@ -171,10 +175,14 @@ const projects = [
 }
 ];
 
-const commitIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12">
-  <circle cx="12" cy="12" r="3"/>
-  <line x1="3" y1="12" x2="9" y2="12"/>
-  <line x1="15" y1="12" x2="21" y2="12"/>
+const ghIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13">
+  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+</svg>`;
+
+const liveIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13">
+  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+  <polyline points="15 3 21 3 21 9"/>
+  <line x1="10" y1="14" x2="21" y2="3"/>
 </svg>`;
 
 const grid = document.getElementById('projectsGrid');
@@ -184,17 +192,22 @@ projects.forEach((p, i) => {
   card.className = 'proj-card reveal';
   card.style.transitionDelay = (i * 0.1) + 's';
 
-  const tags = p.tech.map(t => `<span class="pc-tag">${t}</span>`).join('');
+  const tags  = p.tech.map(t => `<span class="pc-tag">${t}</span>`).join('');
+  let   links = '';
+  if (p.github) links += `<a href="${p.github}" target="_blank" class="pc-link" title="GitHub">${ghIcon}</a>`;
+  if (p.live)   links += `<a href="${p.live}"   target="_blank" class="pc-link" title="Live">${liveIcon}</a>`;
 
   card.innerHTML = `
     <div class="pc-header">
       <span class="pc-icon">${p.icon}</span>
-      <span class="pc-num">${p.num}</span>
+      <div style="display:flex;align-items:center;gap:0.5rem">
+        ${links}
+        <span class="pc-num">${p.num}</span>
+      </div>
     </div>
     <div class="pc-title">${p.title}</div>
     <div class="pc-desc">${p.desc}</div>
     <div class="pc-tech">${tags}</div>
-    <div class="pc-commit">${commitIcon}<span>${p.commit}</span></div>
   `;
 
   grid.appendChild(card);
@@ -204,13 +217,13 @@ projects.forEach((p, i) => {
    SKILLS — DATA & RENDER
    ============================ */
 const skillsData = [
-  { name: 'HTML & CSS',    pct: 88 },
-  { name: 'JavaScript',    pct: 75 },
+  { name: 'HTML & CSS',    pct: 60 },
+  { name: 'JavaScript',    pct: 55},
   { name: 'Python',        pct: 70 },
-  { name: 'Java',          pct: 65 },
+  { name: 'Java',          pct: 75 },
   { name: 'C',             pct: 60 },
   { name: 'SQL',           pct: 65 },
-  { name: 'Git & GitHub',  pct: 78 },
+  { name: 'Git & GitHub',  pct: 60 },
 ];
 
 const skillsList = document.getElementById('skillsList');
@@ -237,6 +250,7 @@ const revealObs = new IntersectionObserver(entries => {
     if (entry.isIntersecting) {
       entry.target.classList.add('visible');
 
+      // Animate skill bars when they become visible
       const bar = entry.target.querySelector('.skill-bar');
       if (bar) {
         setTimeout(() => bar.classList.add('animated'), 100);
