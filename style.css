@@ -311,7 +311,21 @@ nav {
   margin-bottom: 2rem;
 }
 
-
+.commit-banner {
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  border-left: 3px solid var(--cyan);
+  padding: 0.7rem 1.2rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--cyan);
+  margin-bottom: 1rem;
+}
+.commit-banner span {
+  color: var(--muted);
+  margin-right: 0.6rem;
+}
 .tag-line {
   display: inline-block;
   width: 30px; height: 1px;
