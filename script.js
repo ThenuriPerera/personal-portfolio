@@ -120,7 +120,56 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
-
+/* ============================
+   PROJECTS — DATA & RENDER
+   ============================ */
+const projects = [
+  {
+    icon: '🛒',
+    num: '001',
+    title: 'Amazon Frontend Clone',
+    desc: 'Pixel-perfect clone of the Amazon web interface — homepage, product listings, nav bar, cart UI, and add-to-cart interaction. Strong attention to layout fidelity.',
+    tech: ['HTML', 'CSS', 'JavaScript'],
+    github: 'https://github.com/ThenuriPerera/Amazon-project',
+    live: null
+  },
+  {
+    icon: '▶',
+    num: '002',
+    title: 'YouTube Frontend Clone',
+    desc: 'Faithful recreation of YouTube\'s web interface including homepage grid, sidebar, video cards, and search bar. Built for SESA Mentorship Task 01.',
+    tech: ['HTML', 'CSS'],
+    github: 'https://github.com/ThenuriPerera/Youtube-frontend',
+    live: null
+  },
+  {
+  icon: '👨‍💼',
+  num: '003',
+  title: 'Employee Registration System',
+  desc: 'A web-based system for managing employee records including registration, data storage, and retrieval. Designed with structured forms and efficient data handling.',
+  tech: ['Java', 'MySQL', 'HTML', 'CSS'],
+  github: 'https://github.com/ThenuriPerera/EmployeeRegistrationSystem',
+  live: null
+},
+{
+  icon: '🔍',
+  num: '004',
+  title: 'Lost and Found Frontend',
+  desc: 'Frontend interface for a lost and found platform allowing users to report and browse lost items. Clean UI with responsive layout and user-friendly navigation.',
+  tech: ['HTML', 'CSS', 'JavaScript'],
+  github: 'https://github.com/ThenuriPerera/lost-and-found-frontend',
+  live: null
+},
+{
+  icon: '📦',
+  num: '005',
+  title: 'Lost and Found System',
+  desc: 'Full-stack lost and found system enabling users to post, search, and manage lost items. Includes backend integration and database management.',
+  tech: ['Java', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+  github: 'https://github.com/ThenuriPerera/lostandfound',
+  live: null
+}
+];
 
 const commitIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12">
   <circle cx="12" cy="12" r="3"/>
